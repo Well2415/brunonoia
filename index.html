@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0f13">
+<meta name="description" content="Raio-X dos Reels de @brunogustavo_borges e plano para crescer em alcance e seguidores.">
+<meta property="og:title" content="Raio-X dos Reels · @brunogustavo_borges">
+<meta property="og:description" content="O que viralizou, o que travou e o plano de 30 dias para ganhar alcance.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="bruno.jpg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Raio-X Bruno">
+<title>Raio-X dos Reels · @brunogustavo_borges</title>
+<style>
+:root{
+  --bg:#0e0f13;--card:#171920;--card2:#1e2129;--line:#2a2e38;
+  --tx:#eef0f4;--mut:#9aa1ad;--acc:#ff5a7a;--acc2:#ffb547;--ok:#3ecf8e;--bad:#ff6b6b;--blue:#5aa9ff;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+header{padding:28px 0 8px}
+.tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);background:#ffb5471a;border:1px solid #ffb54740;padding:4px 10px;border-radius:99px}
+h1{font-size:30px;line-height:1.15;margin:14px 0 8px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:#0e0f13ee;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  margin:16px -16px 0;padding:10px 16px;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{display:inline-block;color:var(--mut);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;background:var(--card);margin-right:6px}
+nav a:active{background:var(--card2);color:var(--tx)}
+section{margin-top:34px;scroll-margin-top:64px}
+h2{font-size:22px;letter-spacing:-.01em;margin-bottom:6px}
+h2 .n{color:var(--acc);margin-right:6px}
+h3{font-size:17px;margin:18px 0 6px}
+p{margin:8px 0}
+.mut{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-top:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.kpi small{color:var(--mut);font-size:13px}
+.kpi.hl{border-color:#ff5a7a66;background:linear-gradient(160deg,#ff5a7a22,var(--card) 60%)}
+.viral{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px;text-align:center}
+.viral div{background:var(--card2);border-radius:10px;padding:10px 4px}
+.viral b{display:block;font-size:18px}
+.viral small{font-size:11px;color:var(--mut)}
+.q{background:#fff;color:#111;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;margin:10px 0;position:relative}
+.q:before{content:"Bora de prosa";display:block;font-size:10px;font-weight:500;color:#666;margin-bottom:2px}
+.chart{display:flex;align-items:flex-end;gap:2px;height:180px;margin-top:14px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+.chart i{flex:1;background:var(--blue);border-radius:3px 3px 0 0;min-height:2px;opacity:.85}
+.chart i.hot{background:var(--acc)}
+.chart i.new{background:#5c6577}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--mut);margin-top:8px}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+.bars .row{margin:12px 0}
+.bars .lab{display:flex;justify-content:space-between;font-size:14px}
+.bars .track{height:10px;background:var(--card2);border-radius:99px;margin-top:5px;overflow:hidden}
+.bars .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td.r,th.r{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;font-weight:600}
+.p-ok{background:#3ecf8e22;color:var(--ok)}.p-bad{background:#ff6b6b22;color:var(--bad)}.p-mid{background:#ffb54722;color:var(--acc2)}
+.two{display:grid;gap:10px;margin-top:14px}
+.box{border-radius:14px;padding:14px;border:1px solid var(--line)}
+.box.ok{background:#3ecf8e10;border-color:#3ecf8e44}
+.box.bad{background:#ff6b6b10;border-color:#ff6b6b44}
+.box h4{font-size:15px;margin-bottom:6px}
+ul.clean{list-style:none}
+ul.clean li{padding:6px 0 6px 24px;position:relative}
+ul.clean li:before{content:"→";position:absolute;left:0;color:var(--acc)}
+.ok ul.clean li:before{content:"✓";color:var(--ok)}
+.bad ul.clean li:before{content:"✕";color:var(--bad)}
+.diag{counter-reset:d}
+.diag .card{position:relative;padding-left:56px}
+.diag .card:before{counter-increment:d;content:counter(d);position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;
+  background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.diag h4{font-size:16px;margin-bottom:4px}
+.sev{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.bio{background:var(--card2);border-radius:12px;padding:14px;font-size:15px;white-space:pre-line;border-left:3px solid var(--acc)}
+.copy{margin-top:8px;background:none;border:1px solid var(--line);color:var(--tx);border-radius:99px;padding:6px 14px;font-size:13px}
+.copy:active{background:var(--card2)}
+.persona{display:flex;gap:12px;align-items:flex-start}
+.persona .av{flex:0 0 52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-size:24px}
+.steps{counter-reset:s}
+.steps li{list-style:none;position:relative;padding:10px 0 10px 40px;border-bottom:1px dashed var(--line)}
+.steps li:last-child{border:0}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:8px;background:var(--card2);color:var(--acc2);display:grid;place-items:center;font-weight:700;font-size:13px}
+.week{border-left:3px solid var(--acc2);padding-left:12px;margin:16px 0}
+.week b{color:var(--acc2)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:10px;padding:0 14px}
+summary{padding:14px 0;cursor:pointer;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--acc);font-weight:700}
+details[open] summary:after{content:"–"}
+details > div{padding-bottom:14px}
+.check label{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check input{width:20px;height:20px;accent-color:var(--acc);flex:0 0 20px;margin-top:2px}
+.note{font-size:13px;color:var(--mut);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+.big{font-size:18px;font-weight:600}
+@media(min-width:560px){
+  h1{font-size:38px}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+}
+
+html,body{overflow-x:hidden}
+body{-webkit-tap-highlight-color:transparent}
+img{max-width:100%;display:block}
+.logo{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.ring{flex:0 0 96px;width:96px;height:96px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}
+.logo b{display:block;font-size:19px}
+.logo small{color:var(--mut);font-size:13px}
+.cm{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}
+.cm.top{border-color:#ff5a7a66;background:linear-gradient(160deg,#ff5a7a1a,var(--card) 55%)}
+.cm-h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px}
+.cm-likes{font-weight:700;color:var(--acc)}
+.cm-from{color:var(--mut)}
+.cm-t{font-size:16px;font-weight:600;margin:8px 0 6px;word-break:break-word}
+.cm-why{font-size:14px;color:#c9ced8;margin:0}
+.hl-card{border-color:#ffb54755;background:linear-gradient(160deg,#ffb5471a,var(--card) 60%)}
+.fmt{display:grid;gap:16px;margin-top:14px;align-items:start}
+.phone{width:200px;max-width:70%;margin:0 auto;aspect-ratio:9/16;border-radius:26px;border:6px solid #2c303a;background:linear-gradient(#1b1d24,#101116);
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8px;text-align:center;font-size:10px;color:var(--mut)}
+.ph-safe{border:1px dashed #444a57;border-radius:8px;padding:4px 6px;width:100%}
+.ph-safe.b{margin-top:4px}
+.ph-q{background:#fff;color:#111;font-weight:800;border-radius:10px;padding:8px;width:100%;font-size:12px;line-height:1.2}
+.ph-face img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid var(--acc)}
+.ph-sub{color:#fff;font-weight:700;font-size:11px;text-shadow:0 1px 2px #000;background:#0008;border-radius:6px;padding:3px 6px}
+.ph-end{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:800;border-radius:8px;padding:5px 8px;font-size:11px}
+.spec{list-style:none}
+.spec li{padding:9px 0;border-bottom:1px solid var(--line)}
+.spec li b{display:block}
+.spec li span{color:var(--mut);font-size:14px}
+.formats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.fcard .fe{font-size:24px;display:block}
+.fcard b{display:block;margin:4px 0;font-size:15px;line-height:1.25}
+.fcard p{font-size:13px;color:var(--mut);margin:0 0 8px}
+.tips{display:grid;gap:10px;margin-top:14px}
+.tip{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.tip > span{font-size:26px;line-height:1;flex:0 0 32px}
+.tip b{font-size:16px}
+.tip p{margin:4px 0 0;font-size:14px;color:#c9ced8}
+@media(min-width:560px){.fmt{grid-template-columns:220px 1fr}.tips{grid-template-columns:1fr 1fr}}
+@media(max-width:360px){.formats{grid-template-columns:1fr}.viral{grid-template-columns:1fr 1fr}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">
+    <div class="ring"><img src="bruno.jpg" alt="Foto de Bruno Gustavo" width="96" height="96"></div>
+    <div><b>Bruno Gustavo</b><small>@brunogustavo_borges · o mestre da prosa</small></div>
+  </div>
+  <span class="tag">Raio-X · Reels · dez/2026</span>
+  <h1>@brunogustavo_borges<br><span>do viral ao crescimento</span></h1>
+  <p class="sub">Análise de 72 Reels publicados entre 21/nov e 12/dez/2026, com números coletados direto do perfil em 12/12/2026.</p>
+</header>
+
+<nav>
+  <a href="#numeros">Números</a>
+  <a href="#viral">O viral</a>
+  <a href="#comentarios">💬 Comentários</a>
+  <a href="#tendencia">Tendência</a>
+  <a href="#temas">O que funciona</a>
+  <a href="#formato">🎬 Formato</a>
+  <a href="#dicas">💡 Dicas</a>
+  <a href="#diagnostico">Diagnóstico</a>
+  <a href="#publico">Público-alvo</a>
+  <a href="#plano">Plano 30 dias</a>
+  <a href="#roteiro">Roteiro</a>
+  <a href="#checklist">Checklist</a>
+</nav>
+
+<!-- 1 -->
+<section id="numeros">
+  <h2><span class="n">01</span>Números gerais</h2>
+  <p class="mut">Foto do perfil hoje.</p>
+  <div class="grid">
+    <div class="kpi"><b>15,4 mil</b><small>seguidores</small></div>
+    <div class="kpi"><b>259</b><small>posts no total</small></div>
+    <div class="kpi hl"><b>2,2 mi</b><small>views somadas nos 72 Reels</small></div>
+    <div class="kpi"><b>~4,5/dia</b><small>Reels postados no período</small></div>
+  </div>
+  <div class="grid">
+    <div class="kpi"><b>6.791</b><small>mediana de views (sem o viral)</small></div>
+    <div class="kpi"><b>20</b><small>Reels com +10 mil views</small></div>
+    <div class="kpi"><b>8</b><small>Reels com +20 mil views</small></div>
+    <div class="kpi"><b>26</b><small>Reels abaixo de 5 mil</small></div>
+  </div>
+  <div class="card">
+    <p class="big">Resumo em uma frase</p>
+    <p>Você já achou um formato que viraliza. O problema é que está postando demais e misturando temas, e isso está fazendo o alcance cair dia após dia.</p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="viral">
+  <h2><span class="n">02</span>O Reel que explodiu</h2>
+  <p class="mut">Publicado em 21/nov e fixado na aba de Reels.</p>
+  <div class="card">
+    <div class="q">Não dá p acreditar que um cara intelectual igual vc gostava da putaria</div>
+    <div class="viral">
+      <div><b>1,5 mi</b><small>views</small></div>
+      <div><b>107 mil</b><small>curtidas</small></div>
+      <div><b>2.352</b><small>comentários</small></div>
+      <div><b>257 mil</b><small>envios</small></div>
+    </div>
+    <h3>Por que funcionou</h3>
+    <ul class="clean">
+      <li><b>Envios em escala absurda:</b> cerca de 1 envio a cada 6 visualizações. Hoje é isso que o Instagram mais usa para empurrar um Reel para quem não te segue.</li>
+      <li><b>Contraste:</b> o "cara intelectual" respondendo sobre sexo e relacionamento, misturando citação literária com franqueza. Nos comentários te chamam de "Sócrates", "Michel Foucault", "Megamente" e "mestre".</li>
+      <li><b>Identificação:</b> os comentários mais curtidos são pessoas contando a própria história ("literalmente eu"). Isso gera conversa e mais envios.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <p class="big">A lição principal</p>
+    <p>Seu público não te segue por causa de Londres. Ele segue o <b>"mestre"</b>, o tiozão culto e sem filtro que responde perguntas sobre homem, mulher e vida. Essa persona é o seu produto.</p>
+  </div>
+</section>
+
+<!-- COMENTARIOS -->
+<section id="comentarios">
+  <h2><span class="n">03</span>Comentários mais curtidos</h2>
+  <p class="mut">O público mostra nos comentários o que quer ver. Os campeões dos 7 Reels mais fortes:</p>
+
+  <div class="cm top">
+    <div class="cm-h"><span class="cm-likes">❤️ 4.243</span><span class="cm-from">Reel de 1,5 mi</span></div>
+    <p class="cm-t">"Um gênio contemporâneo 😂😂😂"</p>
+    <p class="cm-why">79 respostas. A galera te vê como <b>gênio engraçado</b>. Essa é a marca.</p>
+  </div>
+  <div class="cm top">
+    <div class="cm-h"><span class="cm-likes">❤️ 2.220</span><span class="cm-from">Reel de 1,5 mi</span></div>
+    <p class="cm-t">"Quem concorda com o Megamente clica aqui 👉"</p>
+    <p class="cm-why">Apelido carinhoso que pegou. Dá para usar como bordão ou série.</p>
+  </div>
+  <div class="cm top">
+    <div class="cm-h"><span class="cm-likes">❤️ 798</span><span class="cm-from">Reel de 1,5 mi</span></div>
+    <p class="cm-t">Seguidora conta que um cara lindo quer ficar com ela há 2 anos, mas o papo dele é ruim, e ela sempre some.</p>
+    <p class="cm-why">28 respostas. <b>Pauta pronta:</b> responda com vídeo "Bonito e sem papo: tem salvação?"</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 423</span><span class="cm-from">Reel "200 km" · 61 mil</span></div>
+    <p class="cm-t">"200km? São vizinhos"</p>
+    <p class="cm-why">Humor de exagero. O público quer brincar junto com você.</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 283</span><span class="cm-from">Reel "200 km" · 61 mil</span></div>
+    <p class="cm-t">"O homem que nunca fez isso é um menino! 😂"</p>
+    <p class="cm-why">Vários contaram que já viajaram 800, 1.800 e 2.000 km por alguém. <b>Ideia:</b> "Qual a maior loucura que você já fez por amor?" (react das respostas).</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 261</span><span class="cm-from">Reel de 1,5 mi</span></div>
+    <p class="cm-t">"Literalmente eu"</p>
+    <p class="cm-why">Identificação pura. É o tipo de reação que gera envio para amigos.</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 246 + 206 + 112</span><span class="cm-from">Reel "mulheres maduras" · 33 mil</span></div>
+    <p class="cm-t">"Player Tauz mencionados" · "O cara citar o Tauz realmente detém um grande conhecimento 😂" · "Ganhou um seguidor. Só por citar o grande poeta Player Tauz"</p>
+    <p class="cm-why"><b>Descoberta de ouro:</b> misturar referência pop (rap, anime, meme) com filosofia faz o público <b>seguir</b>. Repita isso de propósito.</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 96</span><span class="cm-from">Reel "gordinha" · 61 mil</span></div>
+    <p class="cm-t">"Vc é pai daquele mano do trap…"</p>
+    <p class="cm-why">Comparações com famosos aparecem muito. Brinque com isso num vídeo ("Me perguntaram se eu sou pai de…").</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 81</span><span class="cm-from">Reel "livros" · 41 mil</span></div>
+    <p class="cm-t">"Divina Comédia e República de Platão"</p>
+    <p class="cm-why">O vídeo cortou antes da indicação e muita gente perguntou "cadê os livros?". <b>Faça a parte 2</b>: curiosidade não resolvida é audiência garantida.</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 61 + 46</span><span class="cm-from">Reel "antes dos 22" · 29 mil</span></div>
+    <p class="cm-t">"Esse é do Goiás mesmo kkkkk" · "Só agora que tu me avisa? Agora já tenho 37 😂"</p>
+    <p class="cm-why">Regionalismo e idade geram conversa. Teste "conselho para quem tem 30", "para quem tem 40"...</p>
+  </div>
+  <div class="cm">
+    <div class="cm-h"><span class="cm-likes">❤️ 52</span><span class="cm-from">Reel "mais de uma mina" · 19 mil</span></div>
+    <p class="cm-t">"Então dá errado pq eu vou em 1 por vez?"</p>
+    <p class="cm-why">Pergunta de seguidor dentro do comentário = próximo vídeo.</p>
+  </div>
+
+  <div class="card hl-card">
+    <p class="big">O que os comentários revelam</p>
+    <ul class="clean">
+      <li><b>Os apelidos dizem quem você é:</b> "mestre", "professor", "Sócrates", "Foucault", "Megamente", "filósofo Python". Use isso na bio, no nome e nas séries.</li>
+      <li><b>Referência pop + filosofia = seguidor novo.</b> O Player Tauz rendeu comentários de "ganhou um seguidor".</li>
+      <li><b>O público quer contar a própria história.</b> Faça perguntas no final do vídeo ("e você, já fez isso?").</li>
+      <li><b>Bordões nasceram sozinhos:</b> "a aula começou", "silêncio, estou absorvendo conhecimento". Abra os vídeos com um bordão fixo.</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- 3 -->
+<section id="tendencia">
+  <h2><span class="n">04</span>Tendência das views</h2>
+  <p class="mut">Os 71 Reels depois do viral, do mais antigo (27/nov) ao mais novo (12/dez).</p>
+  <div class="card">
+    <div class="chart" id="chart" role="img" aria-label="Gráfico de views por Reel, caindo de cerca de 15 mil para cerca de 3 mil"></div>
+    <div class="axis"><span>27/nov</span><span>~3/dez</span><span>~8/dez</span><span>12/dez</span></div>
+    <div class="legend">
+      <span style="--c:var(--acc)">+20 mil</span>
+      <span style="--c:var(--blue)">normal</span>
+      <span style="--c:#5c6577">postado há menos de 2 dias (ainda subindo)</span>
+    </div>
+  </div>
+  <div class="card bars">
+    <p class="big">Média de views por fase</p>
+    <div class="row"><div class="lab"><span>27/nov a 6/dez · 36 Reels</span><b>15.128</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="row"><div class="lab"><span>6/dez a 10/dez · 21 Reels</span><b>7.057</b></div><div class="track"><div class="fill" style="width:47%"></div></div></div>
+    <div class="row"><div class="lab"><span>10/dez a 12/dez · 14 Reels*</span><b>3.065</b></div><div class="track"><div class="fill" style="width:20%"></div></div></div>
+    <p class="mut" style="font-size:13px">*Os mais novos ainda vão crescer um pouco, mas mesmo os que já têm 2 dias (ex.: 2.719 views) estão bem abaixo da fase inicial.</p>
+  </div>
+  <div class="card">
+    <p><b>Leitura:</b> o viral trouxe uma onda de distribuição, e o Instagram foi testando seus Reels seguintes com públicos novos. A média caiu pela metade a cada semana. Isso não é azar: é o algoritmo respondendo a <b>volume alto com envio baixo</b>. Cada Reel fraco "ensina" o Instagram que seu conteúdo novo não vale a pena distribuir.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="temas">
+  <h2><span class="n">05</span>O que funciona e o que não funciona</h2>
+  <p class="mut">Reels abertos um a um: pergunta da caixinha, views e envios.</p>
+  <div class="card tw">
+    <table>
+      <thead><tr><th>Pergunta (resumo)</th><th class="r">Views</th><th class="r">Envios</th><th>Tema</th></tr></thead>
+      <tbody>
+        <tr><td>Intelectual que gosta de "putaria"</td><td class="r">1,5 mi</td><td class="r">257 mil</td><td><span class="pill p-ok">sexo/relação</span></td></tr>
+        <tr><td>"Gosto muito de gordinha, estou errado?"</td><td class="r">61,5 mil</td><td class="r">2.858</td><td><span class="pill p-ok">relação</span></td></tr>
+        <tr><td>Viajar 200 km pra "degustar um petit"</td><td class="r">61,1 mil</td><td class="r">8.052</td><td><span class="pill p-ok">relação</span></td></tr>
+        <tr><td>Indicação de livros</td><td class="r">41,6 mil</td><td class="r">634</td><td><span class="pill p-mid">livros</span></td></tr>
+        <tr><td>Jovem que gosta de mulheres mais maduras</td><td class="r">33,6 mil</td><td class="r">1.788</td><td><span class="pill p-ok">relação</span></td></tr>
+        <tr><td>Maior "cagada" antes dos 22</td><td class="r">29,7 mil</td><td class="r">200</td><td><span class="pill p-ok">conselho de vida</span></td></tr>
+        <tr><td>"Quando vai mostrar seu marido?"</td><td class="r">22,2 mil</td><td class="r">87</td><td><span class="pill p-mid">provocação</span></td></tr>
+        <tr><td>React / dueto com outro criador</td><td class="r">20,1 mil</td><td class="r">87</td><td><span class="pill p-mid">collab</span></td></tr>
+        <tr><td>Ficar com mais de uma mina</td><td class="r">18,9 mil</td><td class="r">962</td><td><span class="pill p-ok">relação</span></td></tr>
+        <tr><td>Terminei há 2 anos e não sinto nada</td><td class="r">4.085</td><td class="r">19</td><td><span class="pill p-mid">tristeza</span></td></tr>
+        <tr><td>Formas de adquirir conhecimento além do livro</td><td class="r">2.719</td><td class="r">2</td><td><span class="pill p-bad">estudo</span></td></tr>
+        <tr><td>Livros / psicologia (Jordan Peterson)</td><td class="r">2.012</td><td class="r">7</td><td><span class="pill p-bad">estudo</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="two">
+    <div class="box ok">
+      <h4>Viraliza</h4>
+      <ul class="clean">
+        <li>Pergunta polêmica sobre homem × mulher, desejo, traição, "estou errado?"</li>
+        <li>Resposta com sabedoria + humor + uma frase de efeito no final</li>
+        <li>Conselho de "mais velho" para homem jovem</li>
+        <li>Perguntas que fazem a pessoa marcar um amigo ("é você")</li>
+      </ul>
+    </div>
+    <div class="box bad">
+      <h4>Trava o alcance</h4>
+      <ul class="clean">
+        <li>Perguntas de estudo e autoajuda séria, sem tensão</li>
+        <li>Tema triste sem virada de humor</li>
+        <li>Vários Reels quase iguais no mesmo dia</li>
+        <li>Indicar livro e o vídeo cortar a parte da indicação (aconteceu no de 41 mil)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card">
+    <p><b>Regra de ouro:</b> o livro e a filosofia são o <i>tempero</i>, não o prato. Relacionamento e vida de homem é o prato. Quando o vídeo é só sobre livro, o envio cai para quase zero.</p>
+  </div>
+</section>
+
+<!-- FORMATO -->
+<section id="formato">
+  <h2><span class="n">06</span>O formato que ele tem que fazer</h2>
+  <p class="mut">A estrutura visual do Reel ideal para alcançar quem ainda não segue.</p>
+
+  <div class="fmt">
+    <div class="phone" aria-hidden="true">
+      <div class="ph-safe">área livre (some atrás do nome)</div>
+      <div class="ph-q">PERGUNTA GRANDE<br>NO TOPO 👆</div>
+      <div class="ph-face"><img src="bruno.jpg" alt="" width="90" height="90"></div>
+      <div class="ph-sub">legenda falada<br>palavra por palavra</div>
+      <div class="ph-end">FRASE FINAL 🔥</div>
+      <div class="ph-safe b">área livre (botões e legenda)</div>
+    </div>
+    <ul class="spec">
+      <li><b>Vertical 9:16</b><span>1080×1920, câmera na altura dos olhos</span></li>
+      <li><b>20 a 40 segundos</b><span>curto o bastante para ser assistido até o fim e repetido</span></li>
+      <li><b>Pergunta em texto grande</b><span>no terço de cima, legível em 1 segundo (não a caixinha pequena)</span></li>
+      <li><b>Legenda queimada no vídeo</b><span>muita gente assiste sem som</span></li>
+      <li><b>Começa na resposta</b><span>sem "então, gente…"; a opinião forte vem na primeira frase</span></li>
+      <li><b>Termina com frase de efeito</b><span>a linha que a pessoa manda para o amigo</span></li>
+      <li><b>Capa com a pergunta</b><span>o grid vira um "cardápio" de perguntas</span></li>
+    </ul>
+  </div>
+
+  <h3>Os 4 formatos para alternar</h3>
+  <div class="formats">
+    <div class="fcard"><span class="fe">🎙️</span><b>Caixinha respondida</b><p>O formato atual, que já viralizou. Base do perfil: 1 por dia.</p><span class="pill p-ok">principal</span></div>
+    <div class="fcard"><span class="fe">💬</span><b>Resposta a comentário</b><p>Use o botão "responder com Reel" nos comentários mais curtidos.</p><span class="pill p-ok">3× semana</span></div>
+    <div class="fcard"><span class="fe">🤝</span><b>React / Collab</b><p>Reagir a vídeo de outro criador de relacionamento. O seu deu 20 mil.</p><span class="pill p-mid">1× semana</span></div>
+    <div class="fcard"><span class="fe">📚</span><b>"O livro que explica isso"</b><p>Situação de relação + o livro que resolve, em linguagem de bar.</p><span class="pill p-mid">1× semana</span></div>
+  </div>
+
+  <h3>Modelo de legenda (copie e adapte)</h3>
+  <div class="bio" id="leg">Gostar de gordinha é errado? 🤔
+O mestre responde sem filtro.
+Manda pra aquele amigo que precisa ouvir isso 👇
+#relacionamento #conselhos #homem #reflexão</div>
+  <button class="copy" data-copy="leg" data-label="Copiar legenda">Copiar legenda</button>
+</section>
+
+<!-- DICAS -->
+<section id="dicas">
+  <h2><span class="n">07</span>Dicas de conteúdo</h2>
+  <p class="mut">Ideias baseadas no que já funcionou no próprio perfil.</p>
+  <div class="tips">
+    <div class="tip"><span>🔥</span><div><b>Série "Estou errado, mestre?"</b><p>Seguidor confessa algo polêmico e você julga. É exatamente o formato dos seus dois Reels de 61 mil.</p></div></div>
+    <div class="tip"><span>🎧</span><div><b>Cite rap, funk, anime e meme</b><p>Junto com Platão e Oscar Wilde. O contraste é sua arma (o Tauz rendeu seguidores).</p></div></div>
+    <div class="tip"><span>🇬🇧</span><div><b>"Em Londres eu aprendi que…"</b><p>Use Londres como prova de vivência dentro de conselhos de relação, e não como tema sozinho.</p></div></div>
+    <div class="tip"><span>👴</span><div><b>"Conselho que eu queria ter ouvido aos 20"</b><p>O "antes dos 22" fez 29 mil. Varie a idade: 25, 30, 40.</p></div></div>
+    <div class="tip"><span>💔</span><div><b>Situações do dia a dia</b><p>Vácuo, visualizou e não respondeu, ex que volta, ciúme, contatinho. Temas que todo mundo já viveu.</p></div></div>
+    <div class="tip"><span>🧩</span><div><b>Partes 1 e 2</b><p>Termine com um gancho ("na parte 2 eu conto os livros"). Faz o pessoal entrar no perfil e seguir.</p></div></div>
+    <div class="tip"><span>👩</span><div><b>Perguntas de mulheres</b><p>"Por que homem some?", "Homem gosta de mulher difícil?". Traz o público feminino, que compartilha muito.</p></div></div>
+    <div class="tip"><span>📌</span><div><b>Bordão fixo de abertura</b><p>Ex.: "Senta que a aula começou." O público já criou isso nos comentários.</p></div></div>
+    <div class="tip"><span>🚫</span><div><b>Evite</b><p>Perguntas de estudo puro e temas tristes sem virada de humor. Ficaram em 2 a 4 mil views.</p></div></div>
+    <div class="tip"><span>⏱️</span><div><b>Menos é mais</b><p>Grave 5, publique os 2 melhores. Nunca 5 seguidos no mesmo dia.</p></div></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="diagnostico" class="diag">
+  <h2><span class="n">08</span>Diagnóstico: o que está segurando o crescimento</h2>
+
+  <div class="card">
+    <span class="sev" style="color:var(--bad)">Crítico</span>
+    <h4>Volume alto demais (4 a 5 Reels por dia)</h4>
+    <p>Foram ~70 Reels em 16 dias. Seus próprios vídeos competem entre si, e os seguidores não dão conta de ver tudo. A taxa de engajamento por vídeo cai, e o Instagram reduz o teste com não seguidores. Só no dia 11–12/dez foram 5 Reels, todos entre 2 mil e 4 mil views.</p>
+  </div>
+  <div class="card">
+    <span class="sev" style="color:var(--bad)">Crítico</span>
+    <h4>Bio vende "Londres", mas o conteúdo é "mestre"</h4>
+    <p>Quem chega pelo viral cai num perfil que fala de Londres e "nenhuma conquista digna de nota". Isso não diz o que a pessoa vai ganhar ao te seguir. É por isso que 1,5 mi de views viraram poucos seguidores.</p>
+  </div>
+  <div class="card">
+    <span class="sev" style="color:var(--acc2)">Alto</span>
+    <h4>Reels sem legenda</h4>
+    <p>Os Reels que abri não tinham texto na legenda. Sem legenda, você perde a busca do Instagram (que hoje funciona como um Google), perde a chamada para comentar e não dá contexto para quem chega de fora.</p>
+  </div>
+  <div class="card">
+    <span class="sev" style="color:var(--acc2)">Alto</span>
+    <h4>Gancho pequeno nos primeiros segundos</h4>
+    <p>A pergunta aparece numa caixinha pequena no meio da tela. No feed rápido, quem não lê em 1 segundo arrasta. A pergunta precisa estar grande, no topo, e você precisa abrir falando a parte mais forte.</p>
+  </div>
+  <div class="card">
+    <span class="sev" style="color:var(--acc2)">Médio</span>
+    <h4>Temas misturados</h4>
+    <p>Relacionamento, livros, tristeza, Londres e estudo, tudo no mesmo dia. O algoritmo não consegue entender "para quem" é o seu perfil, então entrega para menos gente certa.</p>
+  </div>
+  <div class="card">
+    <span class="sev" style="color:var(--blue)">Oportunidade</span>
+    <h4>Comentários de ouro não aproveitados</h4>
+    <p>No viral, um comentário de uma seguidora sobre "o cara lindo com papo ruim" teve quase 800 curtidas e 28 respostas. Isso é pauta pronta. Responder comentário com vídeo é o jeito mais barato de criar o próximo viral.</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="publico">
+  <h2><span class="n">09</span>Público-alvo ideal</h2>
+  <div class="card">
+    <div class="persona">
+      <div class="av">🧔</div>
+      <div>
+        <p class="big">Público principal: homens de 18 a 34 anos</p>
+        <p>Solteiros ou enrolados, que consomem humor e "conselho de homem", acompanham perfis de relacionamento e masculinidade e querem ouvir um mais velho que fala sem filtro, mas com bagagem.</p>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="persona">
+      <div class="av">👩</div>
+      <div>
+        <p class="big">Público secundário: mulheres de 20 a 40 anos</p>
+        <p>Comentam, marcam o "boy" e mandam o vídeo pro grupo das amigas. São elas que geram muitos envios ("olha o que ele falou").</p>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Posicionamento recomendado</h3>
+    <p class="big">"O mestre da prosa: conselho sem filtro sobre mulher, homem e vida, com um livro no bolso."</p>
+    <p class="mut">Londres vira a história de fundo (credibilidade e "vivência"), não a promessa principal.</p>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Bio sugerida</h3>
+    <div class="bio" id="bio">🎙️ O mestre da prosa
+Conselho sem filtro sobre mulher, homem e vida
+📚 Vivi em Londres, li muito, errei mais ainda
+👇 Manda tua pergunta nos stories</div>
+    <button class="copy" data-copy="bio">Copiar bio</button>
+    <p class="mut" style="font-size:13px;margin-top:10px">Nome do perfil (campo "Nome", que entra na busca): <b>Bruno · Mestre da Prosa</b></p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="plano">
+  <h2><span class="n">10</span>Plano de 30 dias</h2>
+
+  <div class="card">
+    <h3 style="margin-top:0">As 8 mudanças</h3>
+    <ol class="steps">
+      <li><b>Cortar para 1 ou 2 Reels por dia.</b> Grave 5 se quiser, mas publique só os 2 melhores. Os outros viram banco para os dias fracos.</li>
+      <li><b>70% relacionamento e vida de homem, 20% conselho de vida com humor, 10% livros.</b> E livro sempre ligado a uma situação de relação ("o que Oscar Wilde diria sobre quem te deixa no vácuo").</li>
+      <li><b>Pergunta gigante na tela nos primeiros 2 segundos.</b> Texto grande no topo, e você já começa falando a frase mais forte, sem "então…".</li>
+      <li><b>Legenda em todo Reel:</b> uma linha com a pergunta em palavras de busca + uma chamada para comentar. Ex.: "Gostar de gordinha é errado? Comenta se você concorda 👇".</li>
+      <li><b>Final com frase de efeito.</b> O que mais se compartilha é a última frase. Feche sempre com uma linha que dê vontade de mandar para alguém.</li>
+      <li><b>Responder comentários com vídeo</b> 3 vezes por semana, escolhendo os comentários com mais curtidas nos Reels que foram bem.</li>
+      <li><b>Uma collab ou react por semana</b> com perfis de humor e relacionamento do mesmo tamanho ou maiores (o react rendeu 20 mil). Use o recurso de Collab para dividir o alcance.</li>
+      <li><b>Trocar a bio</b> e fixar 3 Reels: o viral de 1,5 mi, o "gordinha" e o "200 km". São seu cartão de visita.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Calendário</h3>
+    <div class="week"><b>Semana 1 · Arrumar a casa</b><br>Nova bio e nome, fixar os 3 Reels, passar para 2 Reels/dia, legenda em todos. Abrir caixinha de perguntas todo dia nos stories para juntar pauta.</div>
+    <div class="week"><b>Semana 2 · Dobrar no que funciona</b><br>Só perguntas de relacionamento e vida de homem. Testar gancho com texto gigante. Começar a responder comentários com vídeo.</div>
+    <div class="week"><b>Semana 3 · Séries</b><br>Criar 2 séries fixas com nome ("Estou errado, mestre?" e "Conselho que eu queria ter ouvido aos 20"). Série cria hábito e faz o pessoal maratonar o perfil.</div>
+    <div class="week"><b>Semana 4 · Expandir</b><br>2 collabs na semana. Publicar os mesmos vídeos no TikTok e no YouTube Shorts (sem marca d'água) para pegar público novo. Revisar os números.</div>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Metas para daqui a 30 dias</h3>
+    <div class="grid" style="margin-top:6px">
+      <div class="kpi"><b>10 mil+</b><small>mediana de views por Reel</small></div>
+      <div class="kpi"><b>3%+</b><small>envios ÷ views</small></div>
+      <div class="kpi"><b>1 a cada 5</b><small>Reels passando de 30 mil</small></div>
+      <div class="kpi"><b>25 mil</b><small>seguidores</small></div>
+    </div>
+    <p class="mut" style="font-size:13px">Referências de hoje: o viral teve ~17% de envios; os Reels bons, de 3% a 13%; os fracos, menos de 1%.</p>
+  </div>
+</section>
+
+<!-- 8 -->
+<section id="roteiro">
+  <h2><span class="n">11</span>Roteiro do Reel que viraliza</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><b>0–2s · Pergunta grande na tela</b> + você lendo em voz alta com cara de "lá vem".</li>
+      <li><b>2–5s · Resposta curta e inesperada.</b> A opinião forte vem primeiro ("Errado não, você é sábio.").</li>
+      <li><b>5–20s · O porquê, com bagagem.</b> Uma história sua (Londres, perrengue) ou uma citação de livro em linguagem de bar.</li>
+      <li><b>20–30s · Frase de efeito final.</b> A linha que a pessoa manda para o amigo.</li>
+      <li><b>Legenda:</b> pergunta em palavras de busca + "manda pra quem precisa ouvir isso".</li>
+    </ol>
+  </div>
+  <details>
+    <summary>20 perguntas prontas para gravar</summary>
+    <div>
+      <ul class="clean">
+        <li>Mestre, ela visualiza e não responde. Mando outra?</li>
+        <li>Voltar com a ex é burrice?</li>
+        <li>Mulher bonita e papo ruim: dá pra namorar?</li>
+        <li>Com quantos anos o homem deveria casar?</li>
+        <li>Ela ganha mais que eu. Isso é problema?</li>
+        <li>O que um homem de 40 sabe que o de 20 não sabe?</li>
+        <li>Pegar a amiga da ex é traição?</li>
+        <li>Como saber se ela tá só me usando?</li>
+        <li>Mulher mais velha ou mais nova?</li>
+        <li>Dar um tempo funciona?</li>
+        <li>Homem que chora perde o respeito?</li>
+        <li>Ela pediu senha do celular. Dou?</li>
+        <li>Vale a pena morar fora por amor?</li>
+        <li>O que você aprendeu com mulher em Londres?</li>
+        <li>Qual livro todo homem solteiro deveria ler?</li>
+        <li>Ficar amigo depois de terminar é possível?</li>
+        <li>Dinheiro compra mulher?</li>
+        <li>Como esquecer alguém rápido?</li>
+        <li>Casar ou juntar?</li>
+        <li>Qual o maior erro do homem no primeiro encontro?</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>Horários para testar</summary>
+    <div>
+      <p>Teste dois horários fixos por 2 semanas: <b>12h–13h</b> (almoço) e <b>20h–22h</b> (noite). Depois confira em <i>Insights → Público → Horários mais ativos</i> e fique com o que deu mais views nas primeiras 3 horas.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Recursos do Instagram para usar</summary>
+    <div>
+      <ul class="clean">
+        <li><b>Reels de teste (Trial Reels):</b> mostram o vídeo primeiro só para não seguidores. Ótimo para testar temas novos sem queimar o perfil.</li>
+        <li><b>Collab:</b> o Reel aparece nos dois perfis ao mesmo tempo.</li>
+        <li><b>Caixinha nos stories todo dia:</b> é sua fonte infinita de pauta e mantém os seguidores ativos.</li>
+        <li><b>Carrossel "frases do mestre"</b> 1 vez por semana: carrossel gera salvamento e envio.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- 9 -->
+<section id="checklist">
+  <h2><span class="n">12</span>Checklist</h2>
+  <p class="mut">Os itens marcados ficam salvos neste celular.</p>
+  <div class="card check" id="ck">
+    <label><input type="checkbox">Trocar bio e nome do perfil</label>
+    <label><input type="checkbox">Fixar os 3 melhores Reels</label>
+    <label><input type="checkbox">Limitar a 2 Reels por dia</label>
+    <label><input type="checkbox">Legenda com palavras de busca em todo Reel</label>
+    <label><input type="checkbox">Pergunta grande na tela nos primeiros 2 segundos</label>
+    <label><input type="checkbox">Responder 3 comentários com vídeo nesta semana</label>
+    <label><input type="checkbox">Fechar 1 collab nesta semana</label>
+    <label><input type="checkbox">Criar a série "Estou errado, mestre?"</label>
+    <label><input type="checkbox">Postar também no TikTok e Shorts</label>
+    <label><input type="checkbox">Olhar os Insights (abaixo) toda semana</label>
+  </div>
+  <details>
+    <summary>O que olhar nos Insights (só você vê)</summary>
+    <div>
+      <ul class="clean">
+        <li><b>Taxa de "pulou" nos primeiros segundos:</b> se passar de 50%, o gancho está fraco.</li>
+        <li><b>Tempo médio assistido:</b> compare os Reels de relacionamento com os de livros.</li>
+        <li><b>% de views de não seguidores:</b> é o que mostra se o Instagram está te levando para gente nova.</li>
+        <li><b>Seguidores ganhos por Reel:</b> descubra quais temas convertem view em seguidor.</li>
+        <li><b>Público → idade, gênero e cidade:</b> confirme se o público principal é mesmo homem de 18 a 34.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<p class="note">Dados coletados do perfil público em 12/12/2026. As views dos Reels postados nas últimas 48h ainda estão crescendo. Retenção, alcance de não seguidores e dados demográficos só aparecem nos Insights da conta e não entraram nesta análise.</p>
+
+</div>
+<script>
+(function(){
+  var v=[22200,8470,17800,10400,33600,10500,15300,61500,7629,12800,11000,41600,22400,6587,9626,8399,17900,8468,61100,5943,9922,5731,29700,5685,9316,4938,9113,9605,10600,6546,5135,9014,5018,4181,20100,6791,7533,14400,3260,4903,4515,4778,4004,7354,12300,18900,6078,8729,2751,3470,5770,12600,6933,4197,4351,2719,8650,3769,3184,2946,3645,2965,2990,3500,3278,4085,3217,2012,2615,2654,2048];
+  var max=Math.max.apply(null,v),c=document.getElementById('chart'),h='';
+  for(var i=0;i<v.length;i++){
+    var cls=v[i]>=20000?'hot':(i>=v.length-14?'new':'');
+    h+='<i class="'+cls+'" style="height:'+(v[i]/max*100).toFixed(1)+'%" title="'+v[i].toLocaleString('pt-BR')+' views"></i>';
+  }
+  c.innerHTML=h;
+
+  var KEY='raiox-bruno-ck',st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  var boxes=document.querySelectorAll('#ck input');
+  boxes.forEach(function(b,i){
+    b.checked=!!st[i];
+    b.addEventListener('change',function(){st[i]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}});
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var t=document.getElementById(btn.dataset.copy).innerText;
+      var done=function(){btn.textContent='Copiado ✓';setTimeout(function(){btn.textContent=btn.dataset.label||'Copiar bio'},1800)};
+      if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}
+      else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
+    });
+  });
+})();
+</script>
+</body>
+</html>
